@@ -11,10 +11,10 @@
 
 ###Installation
 
-1Ensure the latest [Citizens2] is installed
-1Download file from [the spigot page](https://www.spigotmc.org/resources/sentries.32819/)
-1Place the Sentries(2.1.x-#xxx).jar in your Plugins folder.
-1Start Server
+1 Ensure the latest [Citizens2] is installed
+1 Download file from [the spigot page](https://www.spigotmc.org/resources/sentries.32819/)
+1 Place the Sentries(2.1.x-#xxx).jar in your Plugins folder.
+1 Start Server
 
 ###Permissions
 
