@@ -25,7 +25,7 @@ See Sentry Permissions
 
 On first load Sentries will make config.yml in plugins/Sentries. This can be used to configure Sentries to your liking. 
 
-Sentries will only make this file if it cannot find it.  If you are getting errors on starting Sentries, please check the [current version](https://raw.githubusercontent.com/Jabelpeeps/Sentries/master/config.yml) to see if anything new has been added.
+Sentries will only make this file if it cannot find it.  If you are getting errors on starting Sentries, please check the [[https://raw.githubusercontent.com/Jabelpeeps/Sentries/master/config.yml][current version]] to see if anything new has been added.
 
 *** Commands
 
