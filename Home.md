@@ -12,24 +12,23 @@ Welcome to the Sentries wiki!
 
 Installation
 Ensure the latest [Citizens2] is installed
-Download file. See top of page
-Place Sentry.jar in your Plugins folder.
+Download file from [the spigot page](https://www.spigotmc.org/resources/sentries.32819/)
+Place the Sentries(2.1.x-#xxx).jar in your Plugins folder.
 Start Server
+
 Permissions
 See Sentry Permissions
 
 Configuration
-On first load Sentry will make config.yml in plugins/Sentry. This can be used to configure Sentry to your liking. See Configuration
+On first load Sentries will make config.yml in plugins/Sentries. This can be used to configure Sentry
+ies to your liking. 
 
-Sentry will only make this file if it cannot find it. So check the page above if anything new has been added.
+Sentry will only make this file if it cannot find it. If yo are getting errors on starting Sentries, please check the [current version](https://raw.githubusercontent.com/Jabelpeeps/Sentries/master/config.yml) to see if anything new has been added.
 
 Commands
-To view help:
+To view help: /sentry help
+To reload the config.yml: /sentry reload
 
-/sentry help
-To reload the config.yml:
-
-/sentry reload
 All /sentry commands below normally require a selected NPC. use /npc select # to do this. Alternatively you may use /sentry # [command] to send a sentry command to a specified sentry without selecting it. # is the Sentry's npcid.
 
 Example: /sentry 3 add target entity:monster will add the monsters target to sentry with npcID 3.
@@ -38,11 +37,10 @@ Creation
 
 To create a sentry, use:
 
-/npc create NPC Name
-/trait sentry
+/npc create NPC Name and then '/trait sentries'
 
 or
-/npc create NPC Name --trait sentry
+/npc create NPC Name --trait sentries
 To give your sentry a place or path to guard use:
 
 /npc path
